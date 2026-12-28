@@ -291,7 +291,7 @@ html+='<section class="card" style="border-color:var(--red)"><h2>到期错题 '+
 '<p class="muted" style="margin:8px 0 0">昨天错的今天复抽，答对就出本。</p>'+
 '<button class="btn red" id="goDue" type="button">复抽错题</button></section>';
 }
-html+='<p class="small" style="text-align:center;margin-top:18px">题库：'+TERMS.length+' 个名词解释（每日抽背至121号） · '+QUESTIONS.length+' 道小题（绪论·第一章·第二章）<br>错题和进度存在这台手机的浏览器里，换手机或清缓存会没。</p>';
+html+='<p class="small" style="text-align:center;margin-top:18px">题库：'+TERMS.length+' 个名词解释（每日抽背至121号） · '+QUESTIONS.length+' 道小题（绪论·第一章·第二章·第三章）<br>错题和进度存在这台手机的浏览器里，换手机或清缓存会没。</p>';
 app.innerHTML=html;
 document.getElementById("goTerms").onclick=function(){ view="terms"; termMode="daily"; render(); window.scrollTo(0,0);};
 document.getElementById("goDaily30").onclick=function(){ startDaily30();};
